@@ -477,7 +477,7 @@
         <div class="wage-row">
             <div class="form-group">
                 <label>Grundlohn (€/hr)</label>
-                <input type="number" id="hourlyWage" step="0.01" min="0" value="13.86" oninput="saveWage(); recalculate();" onchange="saveWage(); recalculate();">
+                <input type="number" id="hourlyWage" step="0.01" min="0" value="14.03" oninput="saveWage(); recalculate();" onchange="saveWage(); recalculate();">
             </div>
             <div class="form-group">
                 <label>Weekly Hours (contract)</label>
@@ -1160,7 +1160,7 @@
         localStorage.removeItem(STORAGE_KEYS.weeklyHours);
         localStorage.removeItem(STORAGE_KEYS.bonuses);
 
-        document.getElementById('hourlyWage').value = '13.86';
+        document.getElementById('hourlyWage').value = '14.03';
         document.getElementById('weeklyHours').value = '38.5';
         document.querySelectorAll('.bonus-toggle').forEach(el => el.classList.remove('active'));
 
